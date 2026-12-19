@@ -1,0 +1,9 @@
+pred maximum archive discrepancy 0.0
+DO maximum archive discrepancy 0.0
+Physical ordering passed
+No target DO or future records needed for any fold, seed 1042
+Scoring omission gains               min       max
+Period                     
+2017-24  0.006934  0.012007
+2023-24  0.008886  0.016059
+2024     0.005859  0.014030

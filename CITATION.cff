@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite this software release and acknowledge the CPCB monitoring reports separately."
+title: "Ganges DO Estimation"
+version: "3.3"
+type: software
+authors:
+  - name: "SA-CRE contributors"
