@@ -1,2 +1,0 @@
-# Experimental outputs
-No results from the full 2013–2024 experiment are included. Create a unique directory with `python run_pipeline.py develop --out results/experiment_2024`. Release test only after documenting station continuity and freezing the design. Generated run directories are ignored by Git by default; explicitly archive the final verified run, its manifest, and all result CSVs for publication (e.g. `git add -f results/experiment_2024`). Never upload smoke outputs as manuscript evidence.
