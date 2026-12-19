@@ -1,9 +1,0 @@
-# Frozen temporal evaluation protocol
-
-1. Confirm station identities and location continuity. Inspect the provenance CSV and document coordinates, evidence and inclusion decisions in `data/provenance/station_continuity_review.csv`. Make exclusions before any full fitting. All default sample counts assume 16 valid stations.
-2. Keep the original 2013–2020 archive unchanged. Use the consolidated data through 2024. Do not infer simultaneous measurements from constructed inverse-extrema rows.
-3. Use 2013–2022 source observations for training, 2023 for model selection / calibration, and 2024 for final test scoring. Training target years are 2014–2022. Development includes expanding-window OOF targets 2016–2023; no training fold sees a later target. Persistence for 2024 may use 2023 DO.
-4. Run unit tests and a smoke run first. Then freeze predictor choices, preprocessing, candidate grids, seeds, station decisions and evaluation measures. Run `develop`. Only 2024 covariates are used to compute frozen test predictions; 2024 DO is masked. The entire public CSV is physically available, so avoid inspecting the 2024 targets manually.
-5. Inspect 2023 diagnostics, including sensitivity and model complexity, before releasing the test. If a change is scientifically justified, create a new development run and document it. Do not pick a model based on 2024 results.
-6. Record source commit, `freeze_manifest.json`, station review and selected configurations. Release test once using the explicit command. Keep raw outputs and disclose all baselines, metrics, results and failed hypotheses. If 2024 outcomes have been viewed before design freeze, describe it as retrospective rather than untouched independent validation.
-7. The previous manuscript's results are not comparable as a direct replication: larger training period, new implementation, baseline search, and evaluation year differ. Do not represent synthetic or smoke tests as research results.
