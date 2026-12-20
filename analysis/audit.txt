@@ -1,0 +1,95 @@
+2023-24 maximum discrepancy 1.7763568394002505e-15
+          Period        Model Endpoint   N    RMSE     MAE     Bias
+Apparent 2017-22          v33     Both 192 0.78688 0.57197 -0.09946
+ Rolling 2017-22          v33     Both 192 0.82702 0.60376 -0.13663
+ Rolling 2017-22           v3     Both 192 0.81883 0.60107 -0.12075
+ Rolling 2017-22        blend     Both 192 0.81418 0.59502 -0.12869
+ Rolling 2017-22         last     Both 192 0.95261 0.70859 -0.07266
+ Rolling 2017-22       recent     Both 192 0.95988 0.70998 -0.08429
+ Rolling 2017-22  half_recent     Both 192 0.90707 0.68090 -0.07847
+ Rolling 2017-22 station_mean     Both 192 1.02187 0.76820 -0.12246
+            2023          v33     Both  32 0.63800 0.47849 -0.09565
+            2023           v3     Both  32 0.66079 0.46850 -0.06488
+            2023        blend     Both  32 0.64010 0.46440 -0.08027
+            2023         last     Both  32 1.04702 0.70625 -0.06250
+            2023       recent     Both  32 1.00685 0.77292 -0.17500
+            2023  half_recent     Both  32 0.96485 0.70312 -0.11875
+            2023 station_mean     Both  32 0.86164 0.62453 -0.25766
+            2024          v33     Both  32 0.79923 0.55808  0.03572
+            2024           v3     Both  32 0.87567 0.67179  0.00779
+            2024        blend     Both  32 0.83048 0.61013  0.02176
+            2024         last     Both  32 0.98043 0.60625  0.10000
+            2024       recent     Both  32 0.99420 0.74688 -0.05729
+            2024  half_recent     Both  32 0.93108 0.63698  0.02135
+            2024 station_mean     Both  32 0.85771 0.70071 -0.13423
+         2023-24          v33     Both  64 0.72312 0.51828 -0.02997
+         2023-24           v3     Both  64 0.77571 0.57014 -0.02854
+         2023-24        blend     Both  64 0.74143 0.53726 -0.02926
+         2023-24         last     Both  64 1.01427 0.65625  0.01875
+         2023-24       recent     Both  64 1.00055 0.75990 -0.11615
+         2023-24  half_recent     Both  64 0.94811 0.67005 -0.04870
+         2023-24 station_mean     Both  64 0.85968 0.66262 -0.19594
+         2017-24          v33     Both 256 0.80231 0.58239 -0.10996
+         2017-24           v3     Both 256 0.80827 0.59334 -0.09770
+         2017-24        blend     Both 256 0.79662 0.58058 -0.10383
+         2017-24         last     Both 256 0.96839 0.69551 -0.04980
+         2017-24       recent     Both 256 0.97021 0.72246 -0.09225
+         2017-24  half_recent     Both 256 0.91750 0.67819 -0.07103
+         2017-24 station_mean     Both 256 0.98383 0.74180 -0.14083
+2017 Model     Persistence  SA-CRE v3.3       gain
+Endpoint                                     
+Maximum      176.4225   120.424002  55.998498
+Minimum       63.6500    44.362741  19.287259 Model          Persistence  SA-CRE v3.3       gain
+State                                             
+Bihar             114.8100    65.541557  49.268443
+Uttar Pradesh      60.8725    50.321001  10.551499
+West Bengal        64.3900    48.924186  15.465814
+Model                             Persistence  SA-CRE v3.3    gain
+Year State Station_Code Endpoint                                  
+2019 Bihar 2552         Maximum         17.64        0.470  17.170
+2023 Bihar 1074         Maximum         15.21        1.779  13.431
+2024 Bihar 3118         Maximum         12.25        0.969  11.281
+2023 Model     Persistence  SA-CRE v3.3       gain
+Endpoint                                     
+Maximum         58.04    26.829126  31.210874
+Minimum          7.80     6.637063   1.162937 Model          Persistence  SA-CRE v3.3       gain
+State                                             
+Bihar                41.51    17.961025  23.548975
+Uttar Pradesh        17.98    12.669316   5.310684
+West Bengal           6.35     2.835849   3.514151
+Model                                     Persistence  SA-CRE v3.3    gain
+Year State         Station_Code Endpoint                                  
+2023 Bihar         1074         Maximum         15.21        1.779  13.431
+2024 Bihar         3118         Maximum         12.25        0.969  11.281
+2023 Uttar Pradesh 1070         Maximum          4.00        0.017   3.983
+2024 Model     Persistence  SA-CRE v3.3       gain
+Endpoint                                     
+Maximum         28.49    16.912288  11.577712
+Minimum          2.27     3.528451  -1.258451 Model          Persistence  SA-CRE v3.3      gain
+State                                            
+Bihar                18.18     8.761153  9.418847
+Uttar Pradesh        10.41    10.374842  0.035158
+West Bengal           2.17     1.304745  0.865255
+Model                                     Persistence  SA-CRE v3.3    gain
+Year State         Station_Code Endpoint                                  
+2024 Bihar         3118         Maximum         12.25        0.969  11.281
+     Uttar Pradesh 1046         Maximum          7.84        5.465   2.375
+     West Bengal   1052         Maximum          0.81        0.274   0.536
+Model                                     Persistence  SA-CRE v3.3      gain
+Year State         Station_Code Endpoint                                    
+2020 West Bengal   1472         Maximum          1.00     7.703125 -6.703125
+     Uttar Pradesh 1046         Maximum          0.09     4.269259 -4.179259
+2022 Bihar         1074         Maximum          1.96     4.936702 -2.976702
+2019 West Bengal   1472         Maximum          0.36     2.555560 -2.195560
+2017 2022                   sq        ae
+Model                         
+RF_history  0.959257  0.723539
+RF_water    0.950471  0.718489
+2017 2024                   sq        ae
+Model                         
+RF_history  0.955859  0.720901
+RF_water    0.935244  0.711151
+2023 2024                   sq        ae
+Model                         
+RF_history  0.945584  0.712987
+RF_water    0.887924  0.689138

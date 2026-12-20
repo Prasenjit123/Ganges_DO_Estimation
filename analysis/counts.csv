@@ -1,0 +1,5 @@
+State,Stations,Train,Validation,Test,Total
+Uttar Pradesh,5,100,10,10,120
+Bihar,5,100,10,10,120
+West Bengal,6,120,12,12,144
+All,16,320,32,32,384
